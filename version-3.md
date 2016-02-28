@@ -1,12 +1,11 @@
-somm stuff ripped out of #10
-and testing wiki editing from #12
+somm stuff ripped out of [Issue 10](https://github.com/utPLSQL/utPLSQL/issues/10)
+and testing wiki editing from [Issue 12](https://github.com/utPLSQL/utPLSQL/issues/12)
 
 please trash as necessary
 
 ### New Features
 
 * Split functionality into core and add-ons.
-* Move legacy (v2) functionality into an add-on.
 * Include code coverage in core.
 * Functional ad-hoc assertion (outside of Test Suite).
 * Simplified repository
@@ -14,12 +13,13 @@ please trash as necessary
 * PL/SQL driven testing.
 * Unit testing non-package objects like table triggers
 
-### Features being removed
+### Features Being Removed
 
-* No required “prefixes” on names
-* No required setup or teardown procedures
-* No pre­setup of TestSuite/TestCase configuration
-* No broad support for ancient Oracle database versions
+* Move legacy (v2) functionality into an add-on.
+* Optional “prefixes” on names - Prefixes can optionally be defined.  Prefixes will limit test cases to those with the prefix.
+* Optional setup and teardown procedures - Setup and teardown procedures can be used if prefixes are defined.  The "per method setup" parameter is also available to control startup and teardown timing.
+* No pre­setup of TestSuite/TestCase configuration - Pre­setup of TestSuite/TestCase configuration would/could be an option in an add-on.  The core would not have provisions for any kind of presetup.  All core configuration is done in the PL/SQL package that drives each TestSuite, or as a utplsql.run procedure parameter.
+* Support for current Oracle database versions only - Current releases of utPLSQL should support the oldest available database version from Oracle. That would limit current functionality to Oracle XE 11gR2. Any testing of features beyond those capabilities would/could be available in "add-ons".
 * No single step installation (Simplicity over convenience)
 
 ### Application of SOLID
