@@ -1,3 +1,5 @@
+_DRAFT_
+
 These definitions are based around the JUnit XML for Jenkins requirement.  There is some translating required as the Oracle database is relational, not object oriented.  Additionally, the Jenkins XML specification has some nuances that are not obvious.
 [How Jenkins CI Parses and Displays JUnit Output](http://nelsonwells.net/2012/09/how-jenkins-ci-parses-and-displays-junit-output/)
 [Jenkins vs JUnit XML Format](https://pzolee.blogs.balabit.com/2012/11/jenkins-vs-junit-xml-format/)
