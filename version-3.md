@@ -52,7 +52,7 @@ Although this list does have some "Features" this sections goal is to define low
 * API is self documenting (i.e. External Tool that can produce documentation)
 * Avoid PackageA referencing PackageB, and PackageB referencing PackageA. 
 
-Although [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design) is OOP concept we are applying what we can to procedural PL/SQL code.
+Although [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)) is OOP concept we are applying what we can to procedural PL/SQL code.
 
 * ("S"OLID) Each Package has a single focus area.  It should not do too much.
 * (S"O"LID) Since there is no inheritance we can't see how to use the Open-Close principal.
