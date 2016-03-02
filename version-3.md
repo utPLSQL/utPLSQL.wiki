@@ -1,7 +1,20 @@
-somm stuff ripped out of [Issue 10](https://github.com/utPLSQL/utPLSQL/issues/10)
-and testing wiki editing from [Issue 12](https://github.com/utPLSQL/utPLSQL/issues/12)
+Table of Contents
 
-please trash as necessary
+* [Introduction](#introduction)
+* [New Features](#new-features)
+* [Features Being Removed](#features-being-removed)
+* [Design Goals](#design-goals)
+
+### Introduction
+
+This is currently the working document on results of discussions, and can and will change at any time.
+If you would like a feature added to utPLSQL please post it as an issue and then after discussion we can reference it here.
+
+Most of this content has come from discussion on issues:
+* [Issue 10](../issues/10)
+* [Issue 12](../issues/12)
+
+
 
 ### New Features
 
@@ -22,17 +35,28 @@ please trash as necessary
 * Support for current Oracle database versions only - Current releases of utPLSQL should support the oldest available database version from Oracle. That would limit current functionality to Oracle XE 11gR2. Any testing of features beyond those capabilities would/could be available in "add-ons".
 * No single step installation (Simplicity over convenience)
 
-### Application of SOLID
+### Design Goals 
 
-Ultimately I took the following design ideas an principles when coding my proposal.
+Although this list does have some "Features" this sections goal is to define lower level design goals to keep the code clean and easier to maintain.
 
-* Each Package has a single focus area. ("S"OLID) It should not do too much.
-* Dependancies where possible should be passed in. (SOLI"D") Example: Don't select from the db if it can be passed in from another package.
-* Interfaces can be developed with a implied contract that a package will have a given set of methods that have the correct parameters. "Tests", "Reporters" use this concept. (SO"L"ID)
-* Interface should be be developed as needed, and be as specific as needed instead of having a single type that defines all dynamic code. Currently I have "tests" and "reporters", and like your concept. (SOL"I"D)
-* Security must be reviewed all the time. For example EXECUTE IMEDIATE is a potential SQL injection security hole, validate everything before putting it in the Dynamic SQL statement.
-* Avoid PackageA referencing PackageB, and PackageB referencing PackageA. I maintain code like this and it's a nightmare of spaghetti. I have found having a "types" package is critical reducing the possibility of this. Also when this occurs you typically have not followed ("S"OLID)
-* DMBS_Output should only occur when user of the system asks for it.
-* Our code should not impact the code that is being tested. So avoid Commit or Rollback.
+* Code Formatting is consistent ([Issue #11](../issues/11) to discuss style options)
+* Developer Tracing (if needed) will be done with a compiler define. (Need to decide the name)
+* No DBMS_Output calls without tester/API user requesting them.
+* No Side effects.  Tests should not alter the behavior of the test. (Avoid Commit or Rollback.)
+* Plug in architecture used for add-ins and different reporting mechanisms.
+* Self Tests developed for the majority of the product.
+* Friendly to databases with tight security permissions.
+* Security must be reviewed all the time. For example EXECUTE IMMEDIATE is a potential SQL injection security hole, validate everything before putting it in the Dynamic SQL statement.
+* Easy Upgrade Path from Version 2
 * Tests should not silently fail to run. (v2 currently can happen if test packages are invalid)
-* Since there is no inheritance i can't see out the Open-Close principal could be applied (S"O"LID)
+* API is self documenting (i.e. External Tool that can produce documentation)
+* Avoid PackageA referencing PackageB, and PackageB referencing PackageA. 
+
+Although [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design) is OOP concept we are applying what we can to procedural PL/SQL code.
+
+* ("S"OLID) Each Package has a single focus area.  It should not do too much.
+* (S"O"LID) Since there is no inheritance we can't see how to use the Open-Close principal.
+* (SO"L"ID) Interfaces can be developed with a implied contract that a package will have a given set of methods that have the correct parameters. "Tests", "Reporters" use this concept. 
+* (SOL"I"D) Interfaces should be be developed as needed, and be as specific as needed instead of having a single type that defines all dynamic code. Currently I have "tests" and "reporters", and like your concept. 
+* (SOLI"D") Dependencies where possible should be passed in.  Example: Don't select from the db if it can be passed in from another package.
+
