@@ -51,9 +51,9 @@ Although this list does have some "Features" this sections goal is to define low
 
 Although [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)) is OOP concept we are applying what we can to procedural PL/SQL code.
 
-* "S"OLID Each Package has a single focus area.  It should not do too much.
-* S"O"LID Since there is no inheritance we can't see how to use the Open-Close principal.
-* SO"L"ID Interfaces can be developed with a implied contract that a package will have a given set of methods that have the correct parameters. "Tests", "Reporters" use this concept. 
-* SOL"I"D Interfaces should be be developed as needed, and be as specific as needed instead of having a single type that defines all dynamic code. Currently I have "tests" and "reporters", and like your concept. 
-* SOLI"D" Dependencies where possible should be passed in.  Example: Don't select from the db if it can be passed in from another package.
+* "S"OLID - Each Package has a single focus area.  It should not do too much.
+* S"O"LID - Since there is no inheritance we can't see how to use the Open-Close principal.
+* SO"L"ID - Interfaces can be developed with a implied contract that a package will have a given set of methods that have the correct parameters. "Tests", "Reporters" use this concept. 
+* SOL"I"D - Interfaces should be be developed as needed, and be as specific as needed instead of having a single type that defines all dynamic code. Currently I have "tests" and "reporters", and like your concept. 
+* SOLI"D" - Dependencies where possible should be passed in.  Example: Don't select from the db if it can be passed in from another package.
 
