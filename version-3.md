@@ -12,7 +12,7 @@ If you would like a feature added to utPLSQL please post it as an issue and then
 
 Most of this content has come from discussion on issues:
 * [Issue 10](../issues/10)
-* [Issue 12](../issues/12)
+
 
 
 
@@ -49,7 +49,7 @@ Although this list does have some "Features" this sections goal is to define low
 * Security must be reviewed all the time. For example EXECUTE IMMEDIATE is a potential SQL injection security hole, validate everything before putting it in the Dynamic SQL statement.
 * Easy Upgrade Path from Version 2
 * Tests should not silently fail to run. (v2 currently can happen if test packages are invalid)
-* API is self documenting (i.e. External Tool that can produce documentation)
+* API is self documenting (i.e. External Tool that can produce documentation)  [Issue 12](../issues/12)
 * Avoid PackageA referencing PackageB, and PackageB referencing PackageA. 
 
 Although [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)) is OOP concept we are applying what we can to procedural PL/SQL code.
