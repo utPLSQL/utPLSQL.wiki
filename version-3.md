@@ -41,7 +41,7 @@ Although this list does have some "Features" this sections goal is to define low
 * No DBMS_Output calls without tester/API user requesting them.
 * No Side effects.  Tests should not alter the behavior of the test. (Avoid Commit or Rollback.)
 * Plug in architecture used for add-ins and different reporting mechanisms.
-* Self Tests developed for the majority of the product.
+* Self Tests developed for the majority of the product. (Build Server portion [Issue #13](../issues/13))
 * Friendly to databases with tight security permissions.
 * Security must be reviewed all the time. For example EXECUTE IMMEDIATE is a potential SQL injection security hole, validate everything before putting it in the Dynamic SQL statement.
 * Easy Upgrade Path from Version 2
