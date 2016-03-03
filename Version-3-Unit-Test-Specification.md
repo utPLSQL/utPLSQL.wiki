@@ -67,5 +67,5 @@ Tests can be registered in the following ways:
 * `setup_auto_detect(owner_name varchar2,package_name varchar2, deferred_detection boolean default true)`
    * `deferred_detection` defers auto detection algorithm to runtime, otherwise it use at registration time and new methods are ignored at execution time.
 
-
+[[Version 3 Roadmap|version 3]]
 
