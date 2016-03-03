@@ -17,7 +17,9 @@ Most of this content has come from discussion on [Issue 10](../issues/10).   Oth
 
 
 ### New Features
-
+* New [[Unit Test Specification|Version 3 Unit Test Specification]] backward compatible with version 2 tests.
+  * Support of Optional Test Metadata 
+  * New `setup`, `test`, and `teardown` detection algorithm
 * Split functionality into core and add-ons.
 * Include code coverage in core.
 * Functional ad-hoc assertion (outside of Test Suite).
