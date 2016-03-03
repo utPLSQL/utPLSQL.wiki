@@ -1,3 +1,5 @@
+**All Version 3 documents should be considered as a DRAFT**
+
 Table of Contents
 
 * [Introduction](#introduction)
