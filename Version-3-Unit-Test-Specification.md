@@ -2,7 +2,7 @@
 
 ## Test Packages
 
-A Unit Test is defined in an Oracle Package.   
+A unit test is defined in an oracle package.   
 
 There are three procedures that are associated with a test.
 * `setup` - Responsible for setting the environment for the given test
@@ -58,8 +58,6 @@ Parameters
    1. else  `setup_tear_down_once` is false
        1. `setup` procedure associated with each `test` procedure
        1. `teardown` procedure associated with each `test` procedure
-
-
 
 ### Test Package Registration
 
