@@ -31,6 +31,9 @@ A test can defined the following methods to allow it describe what procedures ar
 * `function get_test_setup_teardown_once returns boolean;`
 
 ## Test procedure detection algorithm.
+
+This algorithm adds functionality, but allows tests built under version 2 to work with no changes in version 3.
+
 Parameters
 * `prefix VARCHAR2` 
 * `setup_tear_down_once BOOLEAN`
@@ -65,7 +68,7 @@ Tests can be registered in the following ways:
 
 * `setup_explict(owner_name varchar2,package_name varchar2,setup_proc_name varchar2,teardown_proc_name varchar2, teardown_proc_name varchar2)`
 * `setup_auto_detect(owner_name varchar2,package_name varchar2, deferred_detection boolean default true)`
-   * `deferred_detection` defers auto detection algorithm to runtime, otherwise it use at registration time and new methods are ignored at execution time.
+   * `deferred_detection` defers auto detection algorithm to test run time, otherwise it use at registration time and new methods are ignored at test run time.
 
 ---
 
