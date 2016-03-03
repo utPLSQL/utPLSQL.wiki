@@ -7,3 +7,6 @@ This page lists the current list of changes planned in the assertion areas.
       * Separate Package that is not installed for those asserts
       * [Conditional Compiler Defines](http://www.oracle.com/technetwork/database/features/plsql/overview/plsql-conditional-compilation-133587.pdf) on the package to disable/enable the functionality.
   
+---
+
+[[Version 3 Roadmap|version 3]]
