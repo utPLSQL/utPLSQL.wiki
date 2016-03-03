@@ -60,7 +60,7 @@ Although [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)) i
 
 ### Code Refactoring
 
-Below is a list of the planned refactoring and what will be happening with each.   This is currently a work in progress an will change over time.
+Below is a list of the planned refactoring and what will be happening with each.   This is currently a work in progress an will change over time.    It however is critical to define how a [[test is defined|Version 3 Unit Test Specification]]
 
 * [[Assertions|Version 3 Assertions Refactoring]]
 * [[Test Execution|Version 3 Test Execution Refactoring]]
