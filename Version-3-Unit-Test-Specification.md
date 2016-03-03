@@ -1,4 +1,4 @@
-** All Version 3 documents should be considered as a DRAFT **
+**All Version 3 documents should be considered as a DRAFT**
 
 ## Test Packages
 
