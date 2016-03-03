@@ -1,3 +1,5 @@
+**All Version 3 documents should be considered as a DRAFT**
+
 This page lists the current list of changes planned in the assertion areas.
 
 * Changed to stand on there own without references to other packages.
