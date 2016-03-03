@@ -4,6 +4,7 @@ Table of Contents
 * [New Features](#new-features)
 * [Features Being Removed](#features-being-removed)
 * [Design Goals](#design-goals)
+* [Code Refactoring](#code-refactoring)
 
 ### Introduction
 
@@ -56,4 +57,12 @@ Although [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)) i
 * SO"L"ID - Interfaces can be developed with a implied contract that a package will have a given set of methods that have the correct parameters. "Tests", "Reporters" use this concept. 
 * SOL"I"D - Interfaces should be be developed as needed, and be as specific as needed instead of having a single type that defines all dynamic code. Currently I have "tests" and "reporters", and like your concept. 
 * SOLI"D" - Dependencies where possible should be passed in.  Example: Don't select from the db if it can be passed in from another package.
+
+### Code Refactoring
+
+Below is a list of the planned refactoring and what will be happening with each.   This is currently a work in progress an will change over time.
+
+* [[Assertions|Version 3 Assertions Refactoring]]
+* [[Test Execution|Version 3 Test Execution Refactoring]]
+* [[Suite Management|Version 3 Suite Management Refactoring]]
 
