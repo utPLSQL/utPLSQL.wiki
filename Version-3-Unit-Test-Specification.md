@@ -12,8 +12,8 @@ There are three procedures that are associated with a test.
 
 ### Test Package rules
 * A package can have 1 or Many `test` procedures
-* A package can have 0 or Many 'setup` procedures
-* A package can have 0 or Many 'teardown` procedures
+* A package can have 0 or Many `setup` procedures
+* A package can have 0 or Many `teardown` procedures
 * A `test` procedure can have 0 or 1 `setup` procedures
 * A `test` procedure can have 0 or 1 `teardown` procedures
 
@@ -76,7 +76,7 @@ Test suites can be setup to recognized packages in the following ways.
 
 * Auto find packages based of a given set of prefixes.
    * `add_auto_find_package(suite_name varchar2, prefix varchar2);`
-   * 'remove_auto_find_package(suite_name varchar2, prefix varchar2);`
+   * `remove_auto_find_package(suite_name varchar2, prefix varchar2);`
 * Packages can be explicitly added to a suite
    * `add_package_to_suite(suite_name varchar2, package varchar2);`
    * `remove_package_from_suite(suite_name varchar2, package varchar2);`
