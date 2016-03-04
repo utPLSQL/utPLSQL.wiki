@@ -2,7 +2,7 @@
 
 ## Test Packages
 
-A unit test is defined in an oracle package.   
+A unit test is defined in an oracle package.     This document explains how a test can be constructed and used in the unit testing system.    It does not discuss how tests are run or reported.
 
 There are three procedures that are associated with a test.
 * `setup` - Responsible for setting the environment for the given test
