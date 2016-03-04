@@ -66,9 +66,23 @@ Parameters
 
 Tests can be registered in the following ways:
 
-* `setup_explict(owner_name varchar2,package_name varchar2,setup_proc_name varchar2,teardown_proc_name varchar2, teardown_proc_name varchar2)`
-* `setup_auto_detect(owner_name varchar2,package_name varchar2, deferred_detection boolean default true)`
+* `setup_explict(test_suite varchar2,owner_name varchar2,package_name varchar2,setup_proc_name varchar2,teardown_proc_name varchar2, teardown_proc_name varchar2)`
+* `setup_auto_detect(test_suite varchar2,owner_name varchar2,package_name varchar2, deferred_detection boolean default true)`
    * `deferred_detection` defers auto detection algorithm to test run time, otherwise it use at registration time and new methods are ignored at test run time.
+
+### Test Suite Registration
+
+Test suites can be setup to recognized packages in the following ways.
+
+* Auto find packages based of a given set of prefixes.
+   * `add_auto_find_package(suite_name varchar2, prefix varchar2);`
+   * 'remove_auto_find_package(suite_name varchar2, prefix varchar2);`
+* Packages can be explicitly added to a suite
+   * `add_package_to_suite(suite_name varchar2, package varchar2);`
+   * `remove_package_from_suite(suite_name varchar2, package varchar2);`
+* Suite can be added to suites
+   * `add_suite_to_suite(suite_name varchar2, sub_suite_name varchar2);`
+   * `remove_suite_to_suite(suite_name varchar2, sub_suite_name varchar2);`
 
 ---
 
