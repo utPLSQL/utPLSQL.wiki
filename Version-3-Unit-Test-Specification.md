@@ -20,11 +20,12 @@ There are three procedures that are associated with a test.
 ### Optional Test Metadata
 A test can defined the following methods to allow it describe what procedures are `setup`, `test` and `teardown` and how they are associated.
 
-    record test_definition_list (
+    type record test_definition (
       setup_procedure varchar2(30)
       ,test_procedure varchar2(30)
       ,teardown_procedure varchar2(30)
     );
+    type test_definition_list table is table of test_definition;
 
 * `function get_test_list returns ut_types.test_definition_list;`
 * `function get_test_prefix returns varchar2;`
