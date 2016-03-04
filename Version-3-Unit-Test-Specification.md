@@ -55,13 +55,13 @@ Parameters
 1. If `prefix' is NOT Null
    1. if a `setup` method is desired it can be named `prefix || setup` if not found it will look for `setup`
    1. if a `teardown` method is desired it can be named `prefix || teardown` if not found it will look for `teardown`
-   1. all procedure that start with `prefix` with no parameters that are not named `prefix || teardown` or `prefix || teardown` are collected in a list
+   1. all procedure that start with `prefix` with no parameters that are not named `prefix || setup` or `prefix || teardown` are collected in a list
    1. if `setup_tear_down_once` is true
-       1. `setup` procedure associated with first `test` procedure
-       1. `teardown` procedure associated with last `test` procedure
+       1. `[prefix]setup` procedure associated with first `test` procedure
+       1. `[prefix]teardown` procedure associated with last `test` procedure
    1. else  `setup_tear_down_once` is false
-       1. `setup` procedure associated with each `test` procedure
-       1. `teardown` procedure associated with each `test` procedure
+       1. `[prefix]setup` procedure associated with each `test` procedure
+       1. `[prefix]teardown` procedure associated with each `test` procedure
 
 ### Test Package Registration
 
