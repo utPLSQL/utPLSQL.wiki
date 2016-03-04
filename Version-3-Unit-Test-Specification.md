@@ -36,8 +36,8 @@ A test can defined the following methods to allow it describe what procedures ar
 This algorithm adds functionality, but allows tests built under version 2 to work with no changes in version 3.
 
 Parameters
-* `prefix VARCHAR2` 
-* `setup_tear_down_once BOOLEAN`
+* `prefix varchar2` 
+* `setup_tear_down_once boolean`
 
 1. Test checked for `get_test_list` meta data method.   If it exists it is queried and results are used, and other metadata procedure and parameters are ignored.
 1. Test checked for `get_test_prefix` meta data method.   If it exists result is used in place of `prefix` parameter
