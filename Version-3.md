@@ -30,14 +30,14 @@ Most of this content has come from discussion on [Issue 10](../issues/10).   Oth
 
 ### Features Being Removed
 
-* Move legacy (v2) functionality into an add-on.
-* Optional “prefixes” on names - Prefixes can optionally be defined.  Prefixes will limit test cases to those with the prefix.
-* Optional setup and teardown procedures - Setup and teardown procedures can be used if prefixes are defined.  The "per method setup" parameter is also available to control startup and teardown timing.
-* No pre­setup of TestSuite/TestCase configuration - Pre­setup of TestSuite/TestCase configuration would/could be an option in an add-on.  The core would not have provisions for any kind of presetup.  All core configuration is done in the PL/SQL package that drives each TestSuite, or as a utplsql.run procedure parameter.
-* Support for current Oracle database versions only - Current releases of utPLSQL should support the oldest available database version from Oracle. That would limit current functionality to Oracle XE 11gR2. 
+* **Legacy (v2) Functionality** - Move legacy (v2) functionality into an add-on.
+* **Required “prefixes” on names** - Prefixes can optionally be defined.  Prefixes will limit test cases to those with the prefix.
+* **Required setup and teardown procedures** - Setup and teardown procedures can be used if prefixes are defined.  The "per method setup" parameter is also available to control startup and teardown timing.
+* **Pre­setup of TestSuite/TestCase configuration** - Pre­setup of TestSuite/TestCase configuration would/could be an option in an add-on.  The core would not have provisions for any kind of presetup.  All core configuration is done in the PL/SQL package that drives each TestSuite, or as a utplsql.run procedure parameter.
+* **Compatibility with older Oracle database versions** - Current releases of utPLSQL should support the oldest available database version from Oracle. That would limit current compatibility to Oracle XE 11gR2. 
   * Any testing of features beyond those capabilities would/could be available in "add-ons".
-  * support all editions.. enterprise, standard and XE
-* No single step installation (Simplicity over convenience)
+  * Current releases of utPLSQL should support all editions.. enterprise, standard and XE.
+* **Single step installation** - Replace the very complex installation script with simpler scripts.  Each add-on has it's own installation requiring multiple installation steps. (Simplicity over convenience)
 
 ### Design Goals 
 
@@ -72,4 +72,3 @@ Below is a list of the planned refactoring and what will be happening with each.
 * [[Assertions|Version 3 Assertions Refactoring]]
 * [[Test Execution|Version 3 Test Execution Refactoring]]
 * [[Suite Management|Version 3 Suite Management Refactoring]]
-
