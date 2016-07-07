@@ -12,7 +12,7 @@
 
 * Verify everything has been pushed to the master repository.
 
-* Run `utplsql\build\build.pl` and choose option 2 to create and upload the release
+* Run `utplsql\build\build.pl` and choose option 2 to create and release and update website.
 
 * Visit the release page: https://github.com/utPLSQL/utPLSQL/releases
    *  In steps below replace X-X-X with the new version number.
