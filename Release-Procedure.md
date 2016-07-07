@@ -25,3 +25,5 @@
    *  Re-edit Release and press Publish Release.
 
 * Make Announcement Blog Post
+* Update [downloads.md](https://github.com/utPLSQL/utPLSQL.github.io/blob/master/downloads.md) on website
+* Post announcement on utplsql twitter feed.
