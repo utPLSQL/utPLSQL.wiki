@@ -1,4 +1,4 @@
-_DRAFT_
+_(Proposed for removal)_
 
 ### DOUT
 Database Object Under Test.  Name of the database object being tested.
