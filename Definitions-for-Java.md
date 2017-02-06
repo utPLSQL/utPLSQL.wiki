@@ -1,4 +1,4 @@
-_DRAFT_
+_(Proposed for removal)_
 
 ###Object
 In computer science, an object can be a variable, a data structure, or a function, and as such, is a location in memory having a value and possibly referenced by an identifier.([Object (Computer Science) at Wikipedia](https://en.wikipedia.org/wiki/Object_(computer_science)))
