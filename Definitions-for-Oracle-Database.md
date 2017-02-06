@@ -1,4 +1,4 @@
-_DRAFT_
+_(Proposed for removal)_
 
 ### Database Object
 Listed in USER_OBJECTS.  Examples include packages, types, and tables.
